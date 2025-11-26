@@ -1,0 +1,53 @@
+Selamat Datang di Dasbor Proyek Cerdas Anda! 🚀
+--------------------------------------------------
+
+Panduan ini akan menunjukkan cara mengelola seluruh proyek Anda hanya dengan mengedit satu file saja. Anggap saja dasbor ini adalah asisten pribadi Anda yang bisa membaca tabel.
+
+### Pusat Kendali Anda: File `data/tasks.csv`
+
+Ini adalah **SATU-SATUNYA** file yang perlu Anda buka dan edit. Anda bisa membukanya dengan program seperti Microsoft Excel atau Google Sheets.
+
+Setiap baris di file ini akan menjadi sebuah kartu tugas di dasbor.
+
+### Kolom Ajaib (Mohon Jangan Ubah Namanya)
+
+Ada 3 kolom utama yang menjadi "otak" dari dasbor ini. Pastikan ketiga kolom ini selalu ada di file `tasks.csv` Anda.
+
+1.  **Status** (Paling Penting!)
+    * **Fungsi**: Menentukan di kolom mana sebuah tugas akan muncul.
+    * **Isi dengan**:
+        * `belum dimulai` ➔ Tugas masuk ke kolom "Belum Dikerjakan".
+        * `progress` ➔ Tugas masuk ke kolom "Sedang Dikerjakan".
+        * `complete` ➔ Tugas masuk ke kolom "Selesai".
+
+2.  **Deskripsi Kegiatan**
+    * **Fungsi**: Menjadi judul atau nama dari kartu tugas.
+    * **Trik Cerdas**: Awali deskripsi dengan tanda hubung (`-`) untuk membuatnya menjadi sub-tugas. Contoh: `- Kirim email ke klien`. Kartu ini akan tampil sedikit menjorok ke dalam.
+
+3.  **Tahapan**
+    * **Fungsi**: Membuat judul pengelompokan besar di dalam setiap kolom.
+    * **Cara kerja**: Cukup buat satu baris di CSV yang berisi nomor dan nama tahapan (misal, di kolom `Tahapan` isi "2", di `Deskripsi Kegiatan` isi "Persiapan Dokumen"). Baris ini akan menjadi judul grup untuk semua tugas di bawahnya.
+
+### Keajaiban Dimulai: Menambah Info Anda Sendiri ✨
+
+Inilah bagian terbaiknya. Anda **BEBAS** menambah kolom baru apapun di file `tasks.csv` sesuai kebutuhan proyek Anda. Dasbor akan secara otomatis membaca dan menampilkannya di kartu tugas.
+
+**Contoh Skenario:**
+Anda ingin melacak siapa penanggung jawab setiap tugas.
+
+1.  Buka `tasks.csv`.
+2.  Tambahkan kolom baru dengan nama **PIC**.
+3.  Isi nama penanggung jawab di kolom tersebut untuk setiap baris tugas.
+4.  Simpan file-nya.
+
+**Hasilnya?** Secara otomatis, setiap kartu tugas di dasbor sekarang akan menampilkan info "PIC" tanpa Anda perlu menyentuh kode sama sekali!
+
+Anda bisa menambahkan kolom untuk **Anggaran**, **Prioritas**, **Link Dokumen**, atau apapun yang Anda butuhkan!
+
+### Ringkasan Cara Kerja (Sangat Sederhana)
+
+* **Untuk Mengubah Isi Dasbor**: Edit file `data/tasks.csv`.
+* **Untuk Memindahkan Tugas**: Ubah isi kolom `Status` tugas tersebut.
+* **Untuk Menambah Info Baru**: Cukup tambahkan kolom baru di `tasks.csv`.
+
+Selamat bekerja dengan dasbor cerdas Anda!

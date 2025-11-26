@@ -1,0 +1,77 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F7F9FC;
+}
+
+/* Custom scrollbar for a cleaner look */
+.kanban-column::-webkit-scrollbar {
+    width: 6px;
+}
+.kanban-column::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 10px;
+}
+.kanban-column::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+.kanban-column::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Styling for task cards */
+.task-card {
+    transition: all 0.2s ease-in-out;
+}
+.main-task {
+    background-color: #ffffff;
+    border-left: 4px solid #38bdf8; /* sky-400 */
+}
+.sub-task {
+    background-color: #f8fafc; /* slate-50 */
+    margin-left: 1.25rem;
+    border-left: 4px solid #94a3b8; /* slate-400 */
+}
+
+/* Styling for phase titles */
+.phase-title {
+    font-size: 1.125rem; /* text-lg */
+    font-weight: 700; /* font-bold */
+    color: #475569; /* slate-600 */
+    padding-top: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e2e8f0; /* slate-200 */
+    margin-bottom: 0.5rem;
+}
+
+/* Styling for dynamically generated data fields on a card */
+.task-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #f1f5f9; /* slate-100 */
+}
+.task-detail-item {
+    font-size: 0.75rem; /* text-xs */
+    color: #64748b; /* slate-500 */
+}
+.task-detail-item strong {
+    display: block;
+    color: #334155; /* slate-700 */
+    font-weight: 500;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #kanban-board {
+        min-height: auto;
+        height: auto;
+    }
+    .kanban-column {
+        max-height: 50vh;
+    }
+}
+
